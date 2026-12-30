@@ -25,7 +25,7 @@ namespace PrintingExample {
     public class Doctor {
         public Doctor() { }
         public Doctor(int id, string name) {
-            Id = Id;
+            Id = id;
             Name = name;
         }
         [Key()]

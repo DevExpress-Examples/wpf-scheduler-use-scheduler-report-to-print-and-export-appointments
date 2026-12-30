@@ -1,9 +1,7 @@
 ﻿#region #MyPrintHelper
 using DevExpress.Mvvm;
 using DevExpress.Xpf.Printing;
-using DevExpress.Xpf.Printing.Native;
 using DevExpress.Xpf.Scheduling;
-using DevExpress.XtraPrinting.Native;
 using System.Windows;
 
 namespace PrintingExample {
