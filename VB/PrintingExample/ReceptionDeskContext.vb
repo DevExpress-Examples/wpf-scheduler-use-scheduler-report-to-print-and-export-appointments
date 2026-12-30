@@ -30,7 +30,7 @@ Namespace PrintingExample
         End Sub
 
         Public Sub New(ByVal id As Integer, ByVal name As String)
-            Me.Id = Me.Id
+            Me.Id = id
             Me.Name = name
         End Sub
 
